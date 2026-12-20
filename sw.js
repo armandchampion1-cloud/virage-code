@@ -1,5 +1,5 @@
 /* Virage : cache des fichiers nécessaires au mode hors ligne. */
-const CACHE = 'virage-static-v3';
+const CACHE = 'virage-static-v6';
 const FILES = [
   './',
   './index.html',
