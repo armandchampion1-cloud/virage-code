@@ -4,23 +4,67 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f3efe4">
-  <meta name="description" content="Révisez le code de la route à votre rythme : quiz, erreurs, examen blanc et progression locale.">
-  <title>Virage — Réviser le code, à son rythme</title>
+  <meta name="description" content="Révisez le code de la route : quiz, panneaux illustrés, examen blanc et ressources officielles.">
+  <title>Virage — Réviser le code de la route</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="styles.css">
   <script src="questions.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="panneaux.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
+
   <header class="topbar">
-    <a href="#accueil" class="brand" aria-label="Virage, accueil"><span class="brand-mark" aria-hidden="true">V</span><span>virage<span class="brand-dot">.</span></span></a>
-    <div class="top-meta"><span class="xp-chip"><span aria-hidden="true">✳</span> <span id="top-xp">0</span> XP</span><button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false" aria-label="Activer les sons">Son <span aria-hidden="true">off</span></button></div>
+    <a href="#accueil" class="brand" aria-label="Virage, accueil">
+      <span class="brand-mark" aria-hidden="true">V</span>
+      <span>virage<span class="brand-dot">.</span></span>
+    </a>
+    <div class="top-meta">
+      <span class="xp-chip">
+        <span aria-hidden="true">✳</span> <span id="top-xp">0</span> XP
+      </span>
+      <button class="sound-toggle" id="sound-toggle" type="button"
+              aria-pressed="false" aria-label="Activer les sons">
+        Son <span aria-hidden="true">off</span>
+      </button>
+    </div>
   </header>
-  <main id="main" tabindex="-1"><div id="app" aria-live="polite"></div></main>
-  <footer class="site-footer"><span>Un petit virage chaque jour.</span><span>Apprendre aujourd’hui. Conduire demain.</span></footer>
-  <noscript><p class="noscript">Cette application a besoin de JavaScript pour fonctionner. Activez-le dans votre navigateur.</p></noscript>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"8607d2a720d14b038279025b2b5a82e5","spa":2}' crossorigin="anonymous"></script>
+
+  <main id="main" tabindex="-1">
+    <section class="panel" aria-labelledby="ressources-code" style="margin-bottom:20px">
+      <h2 id="ressources-code">Entraînement et ressources officielles</h2>
+      <ul>
+        <li>
+          <a href="https://modules.securite-routiere.gouv.fr/quizz/code/">
+            Test de 40 questions — Sécurité routière
+          </a>
+          <span> : choisissez « Je repasse le code ».</span>
+        </li>
+        <li>
+          <a href="https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074228/">
+            Code de la route en vigueur — Légifrance
+          </a>
+        </li>
+        <li>
+          <a href="https://www.securite-routiere.gouv.fr/reglementation-liee-la-route/signalisation-routiere">
+            Signalisation routière — Sécurité routière
+          </a>
+        </li>
+      </ul>
+      <p>Ces liens nécessitent Internet. Les questions de Virage ne sont pas officielles.</p>
+    </section>
+    <div id="app" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <span>Un petit virage chaque jour.</span>
+    <span>Apprendre aujourd’hui. Conduire demain.</span>
+  </footer>
+
+  <noscript>
+    <p class="noscript">Activez JavaScript pour utiliser les quiz de Virage.</p>
+  </noscript>
 </body>
 </html>
